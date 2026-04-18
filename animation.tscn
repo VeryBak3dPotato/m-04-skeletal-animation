@@ -1,0 +1,684 @@
+[gd_scene format=3 uid="uid://binl7l42db6w1"]
+
+[ext_resource type="Texture2D" uid="uid://dwk3xh055bs3f" path="res://assets/gBot_arm_l.png" id="1_p0jcy"]
+[ext_resource type="Texture2D" uid="uid://257vrb6mqov5" path="res://assets/gBot_forearm_l.png" id="2_k31mc"]
+[ext_resource type="Texture2D" uid="uid://cxnlfemtfs4lf" path="res://assets/gBot_body.png" id="3_s4k54"]
+[ext_resource type="Texture2D" uid="uid://ibx6cxey4xqb" path="res://assets/gBot_leg_l.png" id="4_s282m"]
+[ext_resource type="Texture2D" uid="uid://bwgxbqceuvlcf" path="res://assets/gBot_shin_l.png" id="5_ndmrp"]
+[ext_resource type="Texture2D" uid="uid://7fv4ayjt8clc" path="res://assets/gBot_foot_l.png" id="6_wwtm0"]
+[ext_resource type="Texture2D" uid="uid://c3jxxied5uocg" path="res://assets/gBot_hip.png" id="7_orxcs"]
+[ext_resource type="Texture2D" uid="uid://dfkw2i2g7dh8e" path="res://assets/gBot_leg_r.png" id="8_dcgk3"]
+[ext_resource type="Texture2D" uid="uid://deu3tab31l1ac" path="res://assets/gBot_shin_r.png" id="9_c3a64"]
+[ext_resource type="Texture2D" uid="uid://cw2u4ittlyer0" path="res://assets/gBot_foot_r.png" id="10_0svij"]
+[ext_resource type="Texture2D" uid="uid://du62y3fci6rdb" path="res://assets/gBot_arm_r.png" id="11_ide3h"]
+[ext_resource type="Texture2D" uid="uid://cq4yx4wjk7spq" path="res://assets/gBot_forearm_r.png" id="12_rnwwh"]
+[ext_resource type="Texture2D" uid="uid://cooi1yw3o0osn" path="res://assets/gBot_head.png" id="13_o7cke"]
+[ext_resource type="Texture2D" uid="uid://b80swau8ijkcm" path="res://assets/gBot_jaw.png" id="14_ep138"]
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_ld6hf"]
+target_nodepath = NodePath("../../../IK Targets/FootR Target")
+tip_nodepath = NodePath("Hip/LegR/ShinR/FootR")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 1
+joint_data/0/bone2d_node = NodePath("Hip/LegR")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = 90.99999
+joint_data/0/constraint_angle_max = -66.23999
+joint_data/0/constraint_angle_invert = true
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 2
+joint_data/1/bone2d_node = NodePath("Hip/LegR/ShinR")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = 16.639997
+joint_data/1/constraint_angle_max = 141.12
+joint_data/1/constraint_angle_invert = false
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DLookAt" id="SkeletonModification2DLookAt_u0u5i"]
+bone_index = 3
+bone2d_node = NodePath("Hip/LegR/ShinR/FootR")
+target_nodepath = NodePath("../../../IK Targets/FootR Target/FootR Lookat")
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_eo40d"]
+target_nodepath = NodePath("../../../IK Targets/FootL Target")
+tip_nodepath = NodePath("Hip/LegL/ShinL/FootL")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 8
+joint_data/0/bone2d_node = NodePath("Hip/LegL")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = 90.99999
+joint_data/0/constraint_angle_max = -66.0
+joint_data/0/constraint_angle_invert = true
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 9
+joint_data/1/bone2d_node = NodePath("Hip/LegL/ShinL")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = 16.999998
+joint_data/1/constraint_angle_max = 140.99998
+joint_data/1/constraint_angle_invert = false
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DLookAt" id="SkeletonModification2DLookAt_p8eja"]
+bone_index = 10
+bone2d_node = NodePath("Hip/LegL/ShinL/FootL")
+target_nodepath = NodePath("../../../IK Targets/FootL Target/FootL Lookat")
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_p0jcy"]
+target_nodepath = NodePath("../../../IK Targets/ArmR Target")
+tip_nodepath = NodePath("Hip/ArmR/ForearmR/Marker2D")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 4
+joint_data/0/bone2d_node = NodePath("Hip/ArmR")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = false
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 5
+joint_data/1/bone2d_node = NodePath("Hip/ArmR/ForearmR")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -156.99998
+joint_data/1/constraint_angle_max = 360.0
+joint_data/1/constraint_angle_invert = false
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_k31mc"]
+target_nodepath = NodePath("../../../IK Targets/ArmL Target")
+tip_nodepath = NodePath("Hip/ArmL/ForearmL/Marker2D")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 11
+joint_data/0/bone2d_node = NodePath("Hip/ArmL")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = false
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 12
+joint_data/1/bone2d_node = NodePath("Hip/ArmL/ForearmL")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -156.99998
+joint_data/1/constraint_angle_max = 360.0
+joint_data/1/constraint_angle_invert = false
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DLookAt" id="SkeletonModification2DLookAt_s4k54"]
+bone_index = 6
+bone2d_node = NodePath("Hip/Head")
+target_nodepath = NodePath("../../../IK Targets/Head Target")
+
+[sub_resource type="SkeletonModificationStack2D" id="SkeletonModificationStack2D_ax0lu"]
+enabled = true
+modification_count = 7
+modifications/0 = SubResource("SkeletonModification2DCCDIK_ld6hf")
+modifications/1 = SubResource("SkeletonModification2DLookAt_u0u5i")
+modifications/2 = SubResource("SkeletonModification2DCCDIK_eo40d")
+modifications/3 = SubResource("SkeletonModification2DLookAt_p8eja")
+modifications/4 = SubResource("SkeletonModification2DCCDIK_p0jcy")
+modifications/5 = SubResource("SkeletonModification2DCCDIK_k31mc")
+modifications/6 = SubResource("SkeletonModification2DLookAt_s4k54")
+
+[sub_resource type="Animation" id="Animation_s282m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("IK Targets/FootR Target:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-88, 467)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("IK Targets/FootR Target:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("IK Targets/FootR Target/FootR Lookat:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(82, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("IK Targets/FootR Target/FootR Lookat:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("IK Targets/FootL Target:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(209, 444)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("IK Targets/FootL Target:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("IK Targets/FootL Target/FootL Lookat:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(123, -51)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("IK Targets/FootL Target/FootL Lookat:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("IK Targets/ArmR Target:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(176, 254)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("IK Targets/ArmR Target:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("IK Targets/ArmL Target:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(94, 283)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("IK Targets/ArmL Target:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ndmrp"]
+resource_name = "Walk"
+length = 1.0000033
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("IK Targets/FootR Target:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-88, 467), Vector2(182, 375)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("IK Targets/FootR Target:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("IK Targets/FootR Target/FootR Lookat:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(82, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("IK Targets/FootR Target/FootR Lookat:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("IK Targets/FootL Target:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(209, 444), Vector2(-98, 472)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("IK Targets/FootL Target:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("IK Targets/FootL Target/FootL Lookat:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(123, -51)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("IK Targets/FootL Target/FootL Lookat:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("IK Targets/ArmR Target:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(176, 254), Vector2(-56, 296)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("IK Targets/ArmR Target:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("IK Targets/ArmL Target:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(94, 283), Vector2(292, 261)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("IK Targets/ArmL Target:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wwtm0"]
+_data = {
+&"RESET": SubResource("Animation_s282m"),
+&"Walk": SubResource("Animation_ndmrp")
+}
+
+[node name="Animation" type="Node2D" unique_id=1909237207]
+
+[node name="CharacterContainer" type="Node2D" parent="." unique_id=25623143]
+
+[node name="Body" type="Node2D" parent="CharacterContainer" unique_id=625380974]
+position = Vector2(0, -1)
+
+[node name="GBotArmL" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1541560102]
+position = Vector2(169.11179, 78.75734)
+rotation = -0.17458163
+scale = Vector2(1.0000068, 1.0000068)
+texture = ExtResource("1_p0jcy")
+offset = Vector2(0, 34)
+
+[node name="GBotForearmL" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1386309583]
+position = Vector2(182.427, 183.03052)
+rotation = -0.72319454
+scale = Vector2(0.99993426, 0.99993426)
+texture = ExtResource("2_k31mc")
+offset = Vector2(14, 66)
+
+[node name="GBotBody" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1464350345]
+position = Vector2(106, 87)
+texture = ExtResource("3_s4k54")
+
+[node name="GBotLegL" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1135302880]
+position = Vector2(153.3515, 245.78014)
+rotation = 0.49709207
+scale = Vector2(1.0000004, 1.0000004)
+texture = ExtResource("4_s282m")
+offset = Vector2(-26, 50)
+
+[node name="GBotShinL" type="Sprite2D" parent="CharacterContainer/Body" unique_id=452427379]
+position = Vector2(95.25166, 323.49673)
+rotation = 0.79379797
+scale = Vector2(0.9999955, 0.9999955)
+texture = ExtResource("5_ndmrp")
+offset = Vector2(-1, 50)
+
+[node name="GBotFootL" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1573533758]
+position = Vector2(1.2639313, 400.4914)
+rotation = 0.33074117
+scale = Vector2(0.99994147, 0.99994147)
+texture = ExtResource("6_wwtm0")
+offset = Vector2(28, 1)
+
+[node name="GBotHip" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1675338405]
+position = Vector2(97, 228)
+texture = ExtResource("7_orxcs")
+
+[node name="GBotLegR" type="Sprite2D" parent="CharacterContainer/Body" unique_id=883512238]
+position = Vector2(46.379894, 246.06499)
+rotation = -1.1575413
+scale = Vector2(1.0000165, 1.0000165)
+texture = ExtResource("8_dcgk3")
+offset = Vector2(-5, 57)
+
+[node name="GBotShinR" type="Sprite2D" parent="CharacterContainer/Body" unique_id=568799779]
+position = Vector2(130.46527, 288.02798)
+rotation = -0.29490182
+scale = Vector2(0.9998895, 0.9998895)
+texture = ExtResource("9_c3a64")
+offset = Vector2(4, 57)
+
+[node name="GBotFootR" type="Sprite2D" parent="CharacterContainer/Body" unique_id=948991661]
+position = Vector2(161.05165, 409.3623)
+rotation = -0.29599875
+scale = Vector2(0.99971753, 0.99971753)
+texture = ExtResource("10_0svij")
+offset = Vector2(29, 4)
+
+[node name="GBotArmR" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1654843530]
+position = Vector2(26.786758, 80.05882)
+rotation = 0.67183185
+scale = Vector2(1.0000049, 1.0000049)
+texture = ExtResource("11_ide3h")
+offset = Vector2(8, 35)
+
+[node name="GBotForearmR" type="Sprite2D" parent="CharacterContainer/Body" unique_id=1244115223]
+position = Vector2(-44.751015, 165.19458)
+rotation = -0.050372664
+scale = Vector2(0.99998903, 0.99998903)
+texture = ExtResource("12_rnwwh")
+offset = Vector2(12, 70)
+
+[node name="GBotHead" type="Sprite2D" parent="CharacterContainer/Body" unique_id=133982800]
+position = Vector2(102.00277, 2.853592)
+rotation = 0.012338364
+scale = Vector2(0.999888, 0.999888)
+texture = ExtResource("13_o7cke")
+offset = Vector2(-5, -178)
+
+[node name="GBotJaw" type="Sprite2D" parent="CharacterContainer/Body" unique_id=634568093]
+position = Vector2(14.389427, -28.22639)
+rotation = 0.012338364
+scale = Vector2(0.999888, 0.999888)
+texture = ExtResource("14_ep138")
+offset = Vector2(104, -8)
+
+[node name="Bones" type="Node2D" parent="CharacterContainer" unique_id=37233625]
+
+[node name="Skeleton2D" type="Skeleton2D" parent="CharacterContainer/Bones" unique_id=1319067696]
+rotation = -0.0014353349
+modification_stack = SubResource("SkeletonModificationStack2D_ax0lu")
+
+[node name="Hip" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D" unique_id=2089989421]
+position = Vector2(107, 221)
+rest = Transform2D(1, 0, 0, 1, 107, 221)
+
+[node name="LegR" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip" unique_id=1373904207]
+position = Vector2(-59.01621, 22.019226)
+rotation = 1.264109
+scale = Vector2(1.0000025, 1.0000025)
+rest = Transform2D(1, 0, 0, 1, -59, 22)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ShinR" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegR" unique_id=1747703941]
+position = Vector2(-5.0013275, 93.99906)
+rotation = 0.005192375
+scale = Vector2(0.99997467, 0.99997467)
+rest = Transform2D(1, 0, 0, 1, -5, 94)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="FootR" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegR/ShinR" unique_id=2017975162]
+position = Vector2(-6, 125)
+rest = Transform2D(1, 0, 0, 1, -6, 125)
+auto_calculate_length_and_angle = false
+length = 81.807
+bone_angle = 0.0
+metadata/_local_pose_override_enabled_ = true
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegR/ShinR/FootR" unique_id=1574797105]
+remote_path = NodePath("../../../../../../../Body/GBotFootR")
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegR/ShinR" unique_id=318426783]
+scale = Vector2(0.99999994, 0.99999994)
+remote_path = NodePath("../../../../../../Body/GBotShinR")
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegR" unique_id=592862526]
+remote_path = NodePath("../../../../../Body/GBotLegR")
+
+[node name="ArmR" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip" unique_id=248830168]
+position = Vector2(-80, -141)
+rest = Transform2D(1, 0, 0, 1, -80, -141)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ForearmR" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmR" unique_id=461934785]
+position = Vector2(-3, 111)
+rest = Transform2D(1, 0, 0, 1, -3, 111)
+auto_calculate_length_and_angle = false
+length = 123.685
+bone_angle = 88.421
+metadata/_local_pose_override_enabled_ = true
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmR/ForearmR" unique_id=1966019612]
+remote_path = NodePath("../../../../../../Body/GBotForearmR")
+
+[node name="Marker2D" type="Marker2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmR/ForearmR" unique_id=1204639467]
+position = Vector2(5.5420976, 128.04276)
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmR" unique_id=1596890374]
+remote_path = NodePath("../../../../../Body/GBotArmR")
+
+[node name="Head" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip" unique_id=1754743913]
+position = Vector2(-5, -219)
+rest = Transform2D(1, 0, 0, 1, -5, -219)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="Jaw" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/Head" unique_id=412540562]
+position = Vector2(-88, -30)
+rest = Transform2D(1, 0, 0, 1, -88, -30)
+auto_calculate_length_and_angle = false
+length = 171.544
+bone_angle = 0.0
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/Head/Jaw" unique_id=1220830797]
+remote_path = NodePath("../../../../../../Body/GBotJaw")
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/Head" unique_id=1360737691]
+remote_path = NodePath("../../../../../Body/GBotHead")
+
+[node name="LegL" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip" unique_id=298106562]
+position = Vector2(46, 24)
+rest = Transform2D(1, 0, 0, 1, 46, 24)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ShinL" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegL" unique_id=1910076303]
+position = Vector2(-14, 96)
+rest = Transform2D(1, 0, 0, 1, -14, 96)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="FootL" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegL/ShinL" unique_id=17674166]
+position = Vector2(-11, 121)
+rest = Transform2D(1, 0, 0, 1, -11, 121)
+auto_calculate_length_and_angle = false
+length = 81.807
+bone_angle = 0.0
+metadata/_local_pose_override_enabled_ = true
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegL/ShinL/FootL" unique_id=940848186]
+remote_path = NodePath("../../../../../../../Body/GBotFootL")
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegL/ShinL" unique_id=546235958]
+remote_path = NodePath("../../../../../../Body/GBotShinL")
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/LegL" unique_id=446816196]
+remote_path = NodePath("../../../../../Body/GBotLegL")
+
+[node name="ArmL" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip" unique_id=1066547039]
+position = Vector2(62, -143)
+rest = Transform2D(1, 0, 0, 1, 62, -143)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ForearmL" type="Bone2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmL" unique_id=102751614]
+position = Vector2(-5, 105)
+rest = Transform2D(1, 0, 0, 1, -5, 105)
+auto_calculate_length_and_angle = false
+length = 117.702
+bone_angle = 84.211
+metadata/_local_pose_override_enabled_ = true
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmL/ForearmL" unique_id=1971182742]
+remote_path = NodePath("../../../../../../Body/GBotForearmL")
+
+[node name="Marker2D" type="Marker2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmL/ForearmL" unique_id=43824159]
+position = Vector2(13.564911, 120.25519)
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="CharacterContainer/Bones/Skeleton2D/Hip/ArmL" unique_id=636532696]
+remote_path = NodePath("../../../../../Body/GBotArmL")
+
+[node name="IK Targets" type="Node2D" parent="." unique_id=1303485878]
+
+[node name="FootR Target" type="Node2D" parent="IK Targets" unique_id=135713703]
+position = Vector2(-88, 467)
+
+[node name="FootR Lookat" type="Node2D" parent="IK Targets/FootR Target" unique_id=355604664]
+position = Vector2(82, 1)
+
+[node name="FootL Target" type="Node2D" parent="IK Targets" unique_id=1176142252]
+position = Vector2(209, 444)
+
+[node name="FootL Lookat" type="Node2D" parent="IK Targets/FootL Target" unique_id=762289276]
+position = Vector2(123, -51)
+
+[node name="ArmR Target" type="Node2D" parent="IK Targets" unique_id=1900448108]
+position = Vector2(176, 254)
+
+[node name="ArmL Target" type="Node2D" parent="IK Targets" unique_id=839960243]
+position = Vector2(94, 283)
+
+[node name="Head Target" type="Node2D" parent="IK Targets" unique_id=21294427]
+position = Vector2(357, 5)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=9932957]
+libraries/ = SubResource("AnimationLibrary_wwtm0")
